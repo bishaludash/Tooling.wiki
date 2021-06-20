@@ -1,4 +1,4 @@
-# My menu
+# Wiki
 * [Home][home]
 * [Setup Guidelines][techdocs]
 * [Mappings][usermanual]
