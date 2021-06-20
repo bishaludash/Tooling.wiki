@@ -12,5 +12,5 @@ Average memory consumption by code editors including extensions.
 Code Editor | Memory
 ------------ | -------------
 VS Code | 900MB - 1.5GB
-Sublime 3 | 150MB - 250MB
+Sublime 3 | 110MB - 250MB
 Vim | 10MB - 50MB
