@@ -1,6 +1,7 @@
 # Wiki
 * [Home][home]
 * [Setup Guidelines][techdocs]
+* [Plugins][usermanual]
 * [Mappings][usermanual]
 * [Snippets][usermanual]
 * [Intellisence][usermanual]
