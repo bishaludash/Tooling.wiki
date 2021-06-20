@@ -10,6 +10,6 @@ Obsessed with performance I ended up doing whats called pro-grammer move. Spent 
 Average memory consumption by code editors including extensions.
 Code Editor | Memory
 ------------ | -------------
-VS Code | 700MB - 1.5GB
+VS Code | 900MB - 1.5GB
 Sublime 3 | 150MB - 250MB
 Vim | 10MB - 50MB
